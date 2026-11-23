@@ -1372,9 +1372,9 @@ predef_grid_params_yaml = f"{UFS_DOMAIN_SELECT_HOME}/scripts/predef_grid_params-
 myuds = ufs_domain_select(compute_grid_dflt=1.15, yaml_file_output=config_yaml)
 
 register_grid(myuds, "Trinidad and Tobago auto", -61.13, 10.65, -61.98, 9.85, 'lambert_conformal', -1)
-register_grid(myuds, "Falkland Islands auto", -59.5, -51.7, -61.98, -52.81, 'lambert_conformal', 13000)
+register_grid(myuds, "Falkland Islands auto", -59.5, -51.7, -61.98, -52.81, 'lambert_conformal', -1)
 register_grid(myuds, "Eastern Pacific auto", -141.87, 40.48, -160.29, 16.64, 'lambert_conformal', -1)
-register_grid(myuds, "Oregon Coast 25km", -127.68, 45.72, -132.86, 41.77, 'lambert_conformal', 25000)
+register_grid(myuds, "Oregon Coast auto", -127.68, 45.72, -132.86, 41.77, 'lambert_conformal', -1)
 
 register_from_yaml(myuds, predef_grid_params_yaml)
 
@@ -1382,4 +1382,4 @@ if g_args.file:
     radio_func("GRIB", myuds)
 else:
     myuds.index_dflt = 'LambertConformal'
-    radio_func("Oregon Coast 25km", myuds)
+    radio_func("Oregon Coast auto", myuds)

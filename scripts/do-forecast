@@ -30,7 +30,7 @@ FCST_LEN_HRS=$4
 UFS_DOMAIN_SELECT_HOME=`echo $(realpath $(dirname $0))/.. | sed 's/\/scripts\/\.\.//'`
 
 EXPT_BASEDIR=/tmp/expt/$STACK-$VER
-EXPT_SUBDIR=OR_Coast
+EXPT_SUBDIR=fcst
 
 #
 # Be careful here. The setting of EXPTDIR leads to strange
