@@ -14,8 +14,8 @@ g_help="""
 *     Spacebar: set write component                              *
 *        Key g: toggle global view                               *
 *        Key y: output yaml config                               *
-*        Key -: decrement Gnomonic compute grid by 1%            *
-*        Key +: increment Gnomonic compute grid by 1%            *
+*        Key -: decrement Gnomonic compute grid by 15%           *
+*        Key +: increment Gnomonic compute grid by 15%           *
 *        Key R: set resolution (3km, 13km, 25km, AUTO)           *
 *        Key 0: restore default settings                         *
 *        Key h: show this help                                   *
@@ -523,13 +523,13 @@ class ufs_domain_select():
             else:
                 print(f"on_key_press: resolution set to {int(self.res/1000)}km")
         elif event.key == '+':
-            self.compute_grid += 0.1
-            print(f"on_key_press: set compute grid to {self.compute_grid} of write component")
+            self.compute_grid += 0.15
+            print(f"on_key_press: set compute grid to {self.compute_grid:.2f} of write component")
             plots_draw(self, "set")
         elif event.key == '-':
-            self.compute_grid -= 0.1
+            self.compute_grid -= 0.15
             percent = round(100*(1+self.compute_grid))
-            print(f"on_key_press: set compute grid to {self.compute_grid} of write component")
+            print(f"on_key_press: set compute grid to {self.compute_grid:.2f} of write component")
             plots_draw(self, "set")
         elif event.key == ' ':
             if not event.inaxes:
@@ -1371,10 +1371,10 @@ predef_grid_params_yaml = f"{UFS_DOMAIN_SELECT_HOME}/scripts/predef_grid_params-
 
 myuds = ufs_domain_select(compute_grid_dflt=1.15, yaml_file_output=config_yaml)
 
+register_grid(myuds, "Oregon Coast auto", -127.68, 45.72, -132.86, 41.77, 'lambert_conformal', -1)
 register_grid(myuds, "Trinidad and Tobago auto", -61.13, 10.65, -61.98, 9.85, 'lambert_conformal', -1)
 register_grid(myuds, "Falkland Islands auto", -59.5, -51.7, -61.98, -52.81, 'lambert_conformal', -1)
 register_grid(myuds, "Eastern Pacific auto", -141.87, 40.48, -160.29, 16.64, 'lambert_conformal', -1)
-register_grid(myuds, "Oregon Coast auto", -127.68, 45.72, -132.86, 41.77, 'lambert_conformal', -1)
 
 register_from_yaml(myuds, predef_grid_params_yaml)
 
