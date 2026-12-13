@@ -96,7 +96,7 @@ class forecast():
         s.write_tasks_per_group = 1
         s.date = date
         s.cycle = cycle
-        s.fcst_len_hrs = 6
+        s.fcst_len_hrs = 24
         s.lbc_spec_intvl_hrs = 6
         #s.extrn_mdl_source_basedir_ics = f"{UFS_DOMAIN_SELECT_HOME}/build/DATA-2.2.0/input_model_data/FV3GFS/grib2/{s.date}{s.cycle}"
         #s.extrn_mdl_source_basedir_lbcs = f"{UFS_DOMAIN_SELECT_HOME}/build/DATA-2.2.0/input_model_data/FV3GFS/grib2/{s.date}{s.cycle}"
