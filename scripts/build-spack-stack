@@ -107,8 +107,8 @@ if [ "$VER" == "2.2.0" ] || [ "$VER" == "3.0.0" ]; then
 		spack add $pkg %gcc@$GCC_VERSION
 	done
 
-	spack concretize
-	spack install
+	spack concretize --deprecated
+	spack install --deprecated
 
  	# These are needed to find certain shared libraries
         spack config add 'modules:prefix_inspections:lib64:[LD_LIBRARY_PATH]'

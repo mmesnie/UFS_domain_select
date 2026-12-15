@@ -2,6 +2,7 @@ name: regional_workflow-3.0.0
 channels:
   - conda-forge
   - ufs-community
+  - nodefaults
 dependencies:
   - pylint=2.17*
   - pytest=7.2*
