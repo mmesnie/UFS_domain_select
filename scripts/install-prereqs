@@ -18,12 +18,7 @@ elif cat /etc/issue | awk '{print $2}' | grep -E "^20|^22|^24"; then
 fi
 
 # Essential build tools
-
 sudo apt install git curl build-essential -y
-
-#if cat /etc/issue | awk '{print $2}' | grep -E "^22|24"; then
-#	sudo apt install gfortran-11 -y
-#fi
 
 # For viewing forecast plots
 sudo apt install ristretto -y
@@ -33,7 +28,7 @@ fi
 
 if [ "$STACK" == "hpc" ]; then
 
-	# compiler
+	# compiler utils
 	if cat /etc/issue | awk '{print $2}' | grep -E "^18|^20|^24"; then
 		if cat /etc/issue | awk '{print $2}' | grep -E "^18"; then
 			sudo apt-get install m4
@@ -47,6 +42,7 @@ if [ "$STACK" == "hpc" ]; then
 		fi
 	fi
 
+	# compilers
 	sudo apt-get install gcc-11 g++-11 gfortran-11
 
 	# For cmake
