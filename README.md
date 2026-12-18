@@ -24,7 +24,7 @@ Make sure you have sudo access to install the prereqs.
 
 | Distribution | Stack | UFS model | Last tested OK  |
 | ---          | ---   | ---       | ---             |
-| Ubuntu 24.04 | spack | 3.0.0     | In progress...  |
+| Ubuntu 24.04 | spack | 3.0.0     | 12/17/26        |
 | Ubuntu 24.04 | spack | 2.2.0     | 12/17/26        |
 | Ubuntu 22.04 | spack | 3.0.0     | 5/4/26          |
 | Ubuntu 22.04 | spack | 2.2.0     | 5/4/26          |
