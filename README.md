@@ -30,8 +30,8 @@ Make sure you have sudo access to install the prereqs.
 | Ubuntu 22.04 | spack | 2.2.0     | 5/4/26          |
 | Ubuntu 20.04 | spack | 3.0.0     | 5/4/26          |
 | Ubuntu 20.04 | spack | 2.2.0     | 5/4/26          |
-| Ubuntu 18.04 | spack | 3.0.0     | 5/4/26          |
-| Ubuntu 18.04 | spack | 2.2.0     | 5/4/26          |
+| Ubuntu 18.04 | spack | 3.0.0     | 12/21/26        |
+| Ubuntu 18.04 | spack | 2.2.0     | 12/21/26        |
 
 # Building with hpc stack
 
@@ -52,8 +52,8 @@ Make sure you have sudo access to install the prereqs.
 | Ubuntu 22.04 | hpc   | 2.2.0     | 5/4/26          |
 | Ubuntu 20.04 | hpc   | 3.0.0     | 5/4/26          |
 | Ubuntu 20.04 | hpc   | 2.2.0     | 5/4/26          |
-| Ubuntu 18.04 | hpc   | 3.0.0     | 5/4/26          |
-| Ubuntu 18.04 | hpc   | 2.2.0     | 5/4/26          |
+| Ubuntu 18.04 | hpc   | 3.0.0     | 12/21/26        |
+| Ubuntu 18.04 | hpc   | 2.2.0     | 12/21/26        |
 
 # Generating a new forecast with the GUI
 
